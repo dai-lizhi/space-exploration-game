@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumen Drift — Salvage Run</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="hud">
+    <div id="hud-top">
+      <span id="hud-title">LUMEN DRIFT</span>
+      <span class="hud-item">CREDITS <b id="hud-credits">0</b></span>
+      <span class="hud-item hud-he3">He-3 <b id="hud-he3">0</b></span>
+      <span class="hud-item hud-ti">TITANIUM <b id="hud-ti">0</b></span>
+      <span class="hud-item hud-xe">XENON <b id="hud-xe">0</b></span>
+      <span class="hud-item">FUEL <span class="bar"><i id="hud-fuel"></i></span></span>
+      <span class="hud-item">HULL <span class="bar"><i id="hud-hull"></i></span></span>
+      <span class="hud-item">SITES <b id="hud-sites">0/8</b></span>
+      <span class="hud-item">TIME <b id="hud-time">0:00</b></span>
+    </div>
+    <div id="log"></div>
+    <div id="minimap-wrap"><canvas id="minimap" width="220" height="150"></canvas></div>
+    <div id="hint">WASD / arrows — thrust &nbsp;·&nbsp; click — set course &nbsp;·&nbsp; SPACE — scan &nbsp;·&nbsp; P — pause &nbsp;·&nbsp; R — restart</div>
+  </div>
+  <div id="overlay"></div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
